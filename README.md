@@ -6,6 +6,11 @@ A **100% offline, standalone editorial HTML manual** covering Japanese grammar *
 
 > Looking for spaced-repetition flashcards instead? Check out the companion Anki deck repository: [**`Climaxtologist/complete-japanese-grammar-anki`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki).
 
+<p align="center">
+  <img src="screenshots/manual-home.png" alt="Complete Japanese Grammar — Offline Interactive HTML Manual home screen" width="100%" /><br/>
+  <em>Standalone offline editorial interface — 10 progressive modules from Foundations (M0) to Classical Japanese (M8).</em>
+</p>
+
 ---
 
 <a id="english"></a>
@@ -43,6 +48,11 @@ A **100% offline, standalone editorial HTML manual** covering Japanese grammar *
 - **Built-in Dual-Voice Audio (`6,070` MP3 clips):** Switch playback speed between **`1×`** and **`0.75×`**, or click **`Listen A → B`** on contrastive pairs for sequential comparison.
 - **Furigana-Free Copy-Paste:** Copy clean Japanese text straight out of examples without copied furigana (`<rt>`) or button labels.
 - **Local Progress & Reading Themes:** Switch **Paper / Night** themes (`☾` / `☀`), click **Mark as learned** (`✓`), and flip entries with **`←`** and **`→`**.
+
+<p align="center">
+  <img src="screenshots/manual-pair-ga-wa.png" alt="Interactive contrastive pair view: が vs は with sequential Listen A → B audio" width="100%" /><br/>
+  <em>Side-by-side contrastive pair view (<code>が vs は</code>) with sequential <code>Listen A → B</code> audio, vocabulary chips, and local progress tracking.</em>
+</p>
 
 ### Structure (10 Progressive Modules)
 
@@ -106,7 +116,7 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 ### Descargas directas (`v1.1`)
 
 | Edición | Idioma | Puntos gramaticales | Ejemplos con audio | Pares contrastivos | Tablas sinópticas | Tamaño `.zip` | Descarga |
-|---|---|---|---|---:|---:|---:|---|
+|---|---|---:|---:|---:|---:|---:|---|
 | **Edición Española** | Español | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Descargar `Gramatica_Japonesa_Completa_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Gramatica_Japonesa_Completa_Manual_v1.1.zip) |
 | **Edición Inglesa** | American English | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Descargar `Complete_Japanese_Grammar_EN_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Complete_Japanese_Grammar_EN_Manual_v1.1.zip) |
 | **Edición Italiana** | Italiano | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Descargar `Grammatica_Giapponese_Completa_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Grammatica_Giapponese_Completa_Manual_v1.1.zip) |
