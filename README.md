@@ -1,6 +1,6 @@
-# Complete Japanese Grammar — Offline Interactive HTML Manual (EN · IT · ES)
+# Complete Japanese Grammar — Offline Interactive HTML Manual (EN · IT · ES · PT)
 
-**[English](#english) · [Italiano](#italiano) · [Español](#espanol)**
+**[English](#english) · [Italiano](#italiano) · [Español](#espanol) · [Português](#portugues)**
 
 A **100% offline, standalone editorial HTML manual** covering Japanese grammar **from absolute zero to Classical Japanese**, built for any modern browser with **no server, no installation, and no internet connection required**.
 
@@ -24,11 +24,12 @@ A **100% offline, standalone editorial HTML manual** covering Japanese grammar *
 | **English Edition** | American English | 1,972 | 3,574 | 1,248 | 104 | ~165 MiB | [**Download `Complete_Japanese_Grammar_EN_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Complete_Japanese_Grammar_EN_Manual_v1.1.zip) |
 | **Italian Edition** | Italiano | 1,972 | 3,574 | 1,248 | 104 | ~165 MiB | [**Download `Grammatica_Giapponese_Completa_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Grammatica_Giapponese_Completa_Manual_v1.1.zip) |
 | **Spanish Edition** | Español | 1,972 | 3,574 | 1,248 | 104 | ~165 MiB | [**Download `Gramatica_Japonesa_Completa_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Gramatica_Japonesa_Completa_Manual_v1.1.zip) |
+| **Portuguese Edition** | Português (BR) | 1,972 | 3,574 | 1,248 | 104 | ~165 MiB | [**Download `Complete_Japanese_Grammar_PT_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Complete_Japanese_Grammar_PT_Manual_v1.1.zip) |
 
 ### What's New in `v1.1`
 
 - **+18 new grammar points** (`かね`, `たくても`, `お越しになる`, `てございます`, `を最後に`, `漬け`, `ものかどうか`, `なんてものではない`, `ないのって`, `は否めない`, `を尻目に`, `ともつかない`, `もなにもあったものではない`, `ではなくてなんだろう`, `ほどに`, `へと`, `をも`, `なぞ`), **+34 examples and contrastive pairs**, and **+48 Whisper-verified MP3 audio clips**.
-- **New Spanish Edition:** Full Spanish Interactive Manual (`Abrir_Manual.html`) covering all 1,972 grammar points, 1,248 pairs, 104 tables, 1,580 smart redirects, and 6,070 audio clips.
+- **New Spanish & Brazilian Portuguese Editions:** Full Spanish (`Gramatica_Japonesa_Completa_Manual_v1.1.zip`, `Abrir_Manual.html`) and Brazilian Portuguese (`Complete_Japanese_Grammar_PT_Manual_v1.1.zip`, `Abrir_Manual.html`) offline manuals covering all 1,972 grammar points, 1,248 pairs, 104 tables, 1,580 smart redirects, and 6,070 audio clips.
 - **Furigana-Free Copy-Paste:** Highlighting and copying any Japanese example sentence excludes `<rt>` furigana readings and audio controls automatically.
 - **Existing progress preserved:** Your browser `localStorage` learned status (`✓`) for existing entries stays intact if you keep the same manual folder path.
 
@@ -37,7 +38,7 @@ A **100% offline, standalone editorial HTML manual** covering Japanese grammar *
 1. **Download** the `.zip` archive for your preferred language from the table above (or from the **Releases** page).
 2. **Extract the entire `.zip` folder** to your computer (e.g. Desktop or Documents).
    - **Important:** Do **not** open the HTML file directly from inside the compressed `.zip` preview—otherwise your browser will not load styles, search data, or audio files. Keep the launcher HTML (`Open_Manual.html`, `Apri_Manuale.html`, or `Abrir_Manual.html`) next to its assets folder (`resources/`, `risorse/`, or `recursos/`).
-3. **Double-click `Open_Manual.html`** (EN), **`Apri_Manuale.html`** (IT), or **`Abrir_Manual.html`** (ES) to open it in Chrome, Safari, Firefox, or Edge. Everything runs locally over `file://`—completely offline.
+3. **Double-click `Open_Manual.html`** (EN), **`Apri_Manuale.html`** (IT), or **`Abrir_Manual.html`** (ES / PT) to open it in Chrome, Safari, Firefox, or Edge. Everything runs locally over `file://`—completely offline.
 
 ### Interactive Features & Keyboard Shortcuts
 
@@ -90,13 +91,14 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 | **Edizione Italiana** | Italiano | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Scarica `Grammatica_Giapponese_Completa_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Grammatica_Giapponese_Completa_Manual_v1.1.zip) |
 | **Edizione Inglese** | American English | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Scarica `Complete_Japanese_Grammar_EN_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Complete_Japanese_Grammar_EN_Manual_v1.1.zip) |
 | **Edizione Spagnola** | Español | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Scarica `Gramatica_Japonesa_Completa_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Gramatica_Japonesa_Completa_Manual_v1.1.zip) |
+| **Edizione Portoghese** | Português (BR) | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Scarica `Complete_Japanese_Grammar_PT_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Complete_Japanese_Grammar_PT_Manual_v1.1.zip) |
 
 > Cerchi invece il mazzo per Anki a ripetizione dilazionata? Lo trovi nella repository gemella: [**`Climaxtologist/complete-japanese-grammar-anki`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki).
 
 ### Novità nella `v1.1`
 
 - **+18 nuovi punti grammaticali** (`かね`, `たくても`, `お越しになる`, `てございます`, `を最後に`, `漬け`, `ものかどうか`, `なんてものではない`, `ないのって`, `は否めない`, `を尻目に`, `ともつかない`, `もなにもあったものではない`, `ではなくてなんだろう`, `ほどに`, `へと`, `をも`, `なぞ`), **+34 nuovi esempi e coppie contrastive**, e **+48 nuove clip audio MP3** verificate con Whisper ASR.
-- **Nuova edizione spagnola:** Manuale HTML completo in spagnolo (`Abrir_Manual.html`).
+- **Nuove edizioni spagnola e portoghese (PT-BR):** Manuali HTML completi in spagnolo e portoghese brasiliano (`Abrir_Manual.html`).
 - **Copia-incolla senza furigana:** copiando qualsiasi frase dagli esempi, i furigana (`<rt>`) e i pulsanti audio vengono esclusi automaticamente dagli appunti.
 - **Avanzamento locale conservato:** i segni *appresa* (`✓`) salvati nel `localStorage` per le voci già esistenti restano intatti se mantieni lo stesso percorso locale del manuale.
 
@@ -105,7 +107,7 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 1. **Scarica** l'archivio `.zip` della tua lingua dalla tabella qui sopra (o dalla sezione **Releases**).
 2. **Estrai l'intera cartella `.zip`** sul tuo computer (es. Scrivania o Documenti).
    - **Importante:** **non** aprire il file HTML direttamente dall'anteprima interna dello `.zip`, altrimenti il browser non potrà caricare stile, indice e file audio. Lascia `Apri_Manuale.html` (`Open_Manual.html` / `Abrir_Manual.html`) accanto alla rispettiva cartella `risorse/` (`resources/` / `recursos/`).
-3. **Fai doppio clic su `Apri_Manuale.html`** (IT), **`Open_Manual.html`** (EN) o **`Abrir_Manual.html`** (ES): si apre in qualsiasi browser moderno su `file://`, senza server, senza installazioni e **100% offline**.
+3. **Fai doppio clic su `Apri_Manuale.html`** (IT), **`Open_Manual.html`** (EN) o **`Abrir_Manual.html`** (ES / PT): si apre in qualsiasi browser moderno su `file://`, senza server, senza installazioni e **100% offline**.
 
 ---
 
@@ -120,20 +122,22 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 | **Edición Española** | Español | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Descargar `Gramatica_Japonesa_Completa_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Gramatica_Japonesa_Completa_Manual_v1.1.zip) |
 | **Edición Inglesa** | American English | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Descargar `Complete_Japanese_Grammar_EN_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Complete_Japanese_Grammar_EN_Manual_v1.1.zip) |
 | **Edición Italiana** | Italiano | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Descargar `Grammatica_Giapponese_Completa_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Grammatica_Giapponese_Completa_Manual_v1.1.zip) |
+| **Edición Portuguesa** | Português (BR) | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Descargar `Complete_Japanese_Grammar_PT_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Complete_Japanese_Grammar_PT_Manual_v1.1.zip) |
 
 > ¿Buscas las tarjetas de Anki con repetición espaciada? Las encontrarás en el repositorio hermano: [**`Climaxtologist/complete-japanese-grammar-anki`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki).
 
 ### Novedades en la `v1.1`
 
 - **+18 nuevos puntos gramaticales** (`かね`, `たくても`, `お越しになる`, `てございます`, `を最後に`, `漬け`, `ものかどうか`, `なんてものではない`, `ないのって`, `は否めない`, `を尻目に`, `ともつかない`, `もなにもあったものではない`, `ではなくてなんだろう`, `ほどに`, `へと`, `をも`, `なぞ`), **+34 ejemplos y pares contrastivos** y **+48 clips de audio MP3** verificados con Whisper ASR.
+- **Nuevas ediciones en español y portugués brasileño (PT-BR).**
 - **Copia limpia sin furigana:** al seleccionar y copiar cualquier frase de ejemplo, los furigana (`<rt>`) y los controles de audio se omiten automáticamente.
 
 ### Cómo usar el Manual HTML sin conexión (en 3 pasos)
 
 1. **Descarga** el archivo `.zip` de tu idioma desde la tabla anterior (o desde **Releases**).
 2. **Extrae la carpeta `.zip` completa** en tu ordenador (p. ej., en el Escritorio o Documentos).
-   - **Importante:** no abras el archivo HTML directamente desde la vista previa del `.zip` comprimido; mantén `Abrir_Manual.html` junto a su carpeta `recursos/`.
-3. **Haz doble clic en `Abrir_Manual.html`** (ES), **`Open_Manual.html`** (EN) o **`Apri_Manuale.html`** (IT): se abrirá localmente por `file://` en cualquier navegador moderno, **100 % sin conexión**.
+   - **Importante:** no abras el archivo HTML directamente desde la vista previa del `.zip` comprimido; mantén `Abrir_Manual.html` junto a su carpeta `recursos/` (ES) o `resources/` (PT / EN).
+3. **Haz doble clic en `Abrir_Manual.html`** (ES / PT), **`Open_Manual.html`** (EN) o **`Apri_Manuale.html`** (IT): se abrirá localmente por `file://` en cualquier navegador moderno, **100 % sin conexión**.
 
 ### Funciones interactivas y atajos de teclado
 
@@ -141,6 +145,43 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 - **Buscador instantáneo (`/` o `⌘K` / `Ctrl+K`):** busca por kanji, kana, rōmaji, español, término gramatical o **1.580 reenvíos inteligentes**.
 - **Audio integrado (`6.070` MP3):** velocidad **`1×` / `0.75×`** y escucha secuencial **`Escuchar A → B`**.
 - **Progreso local y temas de lectura:** tema **Papel / Noche** (`☾` / `☀`), botón **Marcar como aprendido** (`✓`) guardado en `localStorage` y navegación secuencial con **`←`** y **`→`**.
+
+---
+
+<a id="portugues"></a>
+
+## Português (BR)
+
+### Downloads diretos (`v1.1`)
+
+| Edição | Idioma | Pontos gramaticais | Exemplos com áudio | Pares contrastivos | Tabelas-resumo | Tamanho `.zip` | Download |
+|---|---|---:|---:|---:|---:|---:|---|
+| **Edição em Português** | Português (BR) | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Baixar `Complete_Japanese_Grammar_PT_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Complete_Japanese_Grammar_PT_Manual_v1.1.zip) |
+| **Edição em Inglês** | American English | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Baixar `Complete_Japanese_Grammar_EN_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Complete_Japanese_Grammar_EN_Manual_v1.1.zip) |
+| **Edição em Italiano** | Italiano | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Baixar `Grammatica_Giapponese_Completa_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Grammatica_Giapponese_Completa_Manual_v1.1.zip) |
+| **Edição em Espanhol** | Español | 1.972 | 3.574 | 1.248 | 104 | ~165 MiB | [**Baixar `Gramatica_Japonesa_Completa_Manual_v1.1.zip`**](https://github.com/Climaxtologist/complete-japanese-grammar-manual/releases/latest/download/Gramatica_Japonesa_Completa_Manual_v1.1.zip) |
+
+> Procura os cartões do Anki com repetição espaçada? Veja o repositório irmão: [**`Climaxtologist/complete-japanese-grammar-anki`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki).
+
+### Novidades na `v1.1` (Edição em Português Brasileiro)
+
+- **+18 novos pontos gramaticais** (`かね`, `たくても`, `お越しになる`, `てございます`, `を最後に`, `漬け`, `ものかどうか`, `なんてものではない`, `ないのって`, `は否めない`, `を尻目に`, `ともつかない`, `もなにもあったものではない`, `ではなくてなんだろう`, `ほどに`, `へと`, `をも`, `なぞ`), **+34 novos exemplos e pares contrastivos** e **+48 clipes de áudio MP3** verificados com Whisper ASR.
+- **Edição PT-BR totalmente revisada:** `1.972` pontos, `3.574` exemplos com áudio, `1.248` pares contrastivos, `104` tabelas-resumo, `1.580` redirecionamentos inteligentes e `100%` de paridade com o baralho do Anki PT-BR.
+- **Copiar e colar sem furigana:** ao selecionar e copiar qualquer frase dos exemplos, as leituras em furigana (`<rt>`) e os botões de áudio são excluídos automaticamente da área de transferência.
+
+### Como usar o Manual HTML offline (em 3 passos)
+
+1. **Baixe** o arquivo `.zip` do seu idioma na tabela acima (ou em **Releases**).
+2. **Extraia a pasta `.zip` completa** no seu computador (por exemplo, na Área de Trabalho ou em Documentos).
+   - **Importante:** não abra o arquivo HTML diretamente de dentro da visualização compactada do `.zip` — mantenha `Abrir_Manual.html` ao lado da pasta `resources/` (`risorse/` em IT, `recursos/` em ES).
+3. **Dê um duplo clique em `Abrir_Manual.html`** (PT / ES), **`Open_Manual.html`** (EN) ou **`Apri_Manuale.html`** (IT): ele abre localmente em `file://` em qualquer navegador moderno, **100% offline**.
+
+### Recursos interativos e atalhos de teclado
+
+- **Barra lateral com duas abas (`M` para abrir/fechar):** **Sumário** (`1.972` pontos em 10 módulos progressivos) e **Pares** (`1.248` pares contrastivos).
+- **Busca instantânea (`/` ou `⌘K` / `Ctrl+K`):** pesquise por kanji, kana, romaji, português, termo gramatical ou **1.580 redirecionamentos inteligentes**.
+- **Áudio integrado (`6.070` MP3):** velocidade **`1×` / `0,75×`** e reprodução sequencial **`Ouvir A → B`** nos pares contrastivos.
+- **Progresso local e temas de leitura:** tema **Papel / Noite** (`☾` / `☀`), botão **Marcar como aprendido** (`✓`) salvo em `localStorage` e navegação sequencial com **`←`** e **`→`**.
 
 ---
 
