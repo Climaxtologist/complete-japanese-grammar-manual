@@ -6,6 +6,9 @@ A **100% offline, standalone editorial HTML manual** covering Japanese grammar *
 
 > Looking for spaced-repetition flashcards instead? Check out the companion Anki deck repository: [**`Climaxtologist/complete-japanese-grammar-anki`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki).
 
+> [!NOTE]
+> **Agentic AI Creation & Accuracy Disclaimer:** This project was designed, authored, localized, and audited using **agentic AI systems**. Although the grammar inventory, cross-checks, and reviews were grounded in rigorous, authoritative Japanese reference works, **100% linguistic or translation accuracy cannot be guaranteed**. See the methodology & disclaimer section below in your language, and feel free to open an Issue if you spot an error.
+
 <p align="center">
   <img src="screenshots/manual-home.png" alt="Complete Japanese Grammar — Offline Interactive HTML Manual home screen" width="100%" /><br/>
   <em>Standalone offline editorial interface — 10 progressive modules from Foundations (M0) to Classical Japanese (M8).</em>
@@ -71,9 +74,13 @@ A **100% offline, standalone editorial HTML manual** covering Japanese grammar *
 | `M8` · Classical Japanese | *Bungo / Kobun*: classical verb classes, auxiliaries, *kakarimusubi* with classic citations | 63 |
 | **Total** | | **1,972** |
 
-### Originality & Reference Works Consulted
+### Originality, Agentic Creation & Accuracy Disclaimer
 
-All example sentences, translations, explanations, and reference sheets are **100% original**—written from scratch with zero copied sentences or explanations from third-party books or websites.
+> [!IMPORTANT]
+> **Created with agentic AI systems — no guarantee of 100% accuracy.**
+> This offline manual (across all four language editions) was designed, authored, localized, audited, and assembled using **agentic AI systems**. Although the grammar inventory, explanations, and multi-pass reviews were grounded in rigorous, authoritative Japanese grammar reference works, **we cannot guarantee 100% linguistic, grammatical, or translation accuracy**: subtle errors, edge-case inaccuracies, or slightly unnatural phrasing may still occur. Please use this manual as a structured study reference alongside native input and primary grammar works, and open a [GitHub Issue](https://github.com/Climaxtologist/complete-japanese-grammar-manual/issues) if you spot anything that should be corrected.
+
+All example sentences, translations, explanations, and reference sheets are **100% original**—written from scratch without copying sentences or explanations from third-party books or websites.
 
 The grammar inventory and cross-checks were compiled against [Bee's Ultimate Grammar Dictionary](https://github.com/bee-san/bees-ultimate-grammar-dictionary) (rev. `2026.11.30.2`) across 17 reference works:
 *IMABI, Bunpro, 絵でわかる日本語, 日本語文型辞典 (and its English edition), NINJAL 日本語文型データベース, 毎日のんびり日本語教師, AIUEO, どんなときどう使う, A Dictionary of Basic / Intermediate / Advanced Japanese Grammar (DoJG), 文法, 日本語NET, Yokubi, くらべてわかる日本語表現文型辞典, 日本語の森 JLPT この一冊で合格する, くらべてわかる てにをは日本語助詞辞典, and All About Particles (Naoko Chino).*
@@ -108,6 +115,12 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 2. **Estrai l'intera cartella `.zip`** sul tuo computer (es. Scrivania o Documenti).
    - **Importante:** **non** aprire il file HTML direttamente dall'anteprima interna dello `.zip`, altrimenti il browser non potrà caricare stile, indice e file audio. Lascia `Apri_Manuale.html` (`Open_Manual.html` / `Abrir_Manual.html`) accanto alla rispettiva cartella `risorse/` (`resources/` / `recursos/`).
 3. **Fai doppio clic su `Apri_Manuale.html`** (IT), **`Open_Manual.html`** (EN) o **`Abrir_Manual.html`** (ES / PT): si apre in qualsiasi browser moderno su `file://`, senza server, senza installazioni e **100% offline**.
+
+### Metodologia, creazione con sistemi agentici e nota sull'accuratezza
+
+> [!IMPORTANT]
+> **Progetto realizzato con sistemi agentici — correttezza al 100% non garantita.**
+> Questo manuale offline (in tutte e quattro le edizioni linguistiche) è stato progettato, redatto, adattato, revisionato e assemblato mediante **sistemi agentici di intelligenza artificiale**. Sebbene l'inventario grammaticale, le verifiche incrociate e gli audit siano basati su **fonti e opere di riferimento rigorose** (tra cui *Bee's Ultimate Grammar Dictionary*, incrociato su 17 testi autorevoli come *DoJG*, *日本語文型辞典*, *NINJAL*, *IMABI* e *どんなときどう使う*), **non possiamo garantire la correttezza al 100%** di ogni esempio, sfumatura grammaticale o traduzione. Ti invitiamo a usare il manuale con spirito critico accanto a input nativi e testi di riferimento, e a segnalare eventuali inesattezze aprendo una [Issue su GitHub](https://github.com/Climaxtologist/complete-japanese-grammar-manual/issues).
 
 ---
 
@@ -146,6 +159,12 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 - **Audio integrado (`6.070` MP3):** velocidad **`1×` / `0.75×`** y escucha secuencial **`Escuchar A → B`**.
 - **Progreso local y temas de lectura:** tema **Papel / Noche** (`☾` / `☀`), botón **Marcar como aprendido** (`✓`) guardado en `localStorage` y navegación secuencial con **`←`** y **`→`**.
 
+### Metodología, creación con sistemas agénticos y aviso de precisión
+
+> [!IMPORTANT]
+> **Proyecto creado con sistemas agénticos — no se garantiza una exactitud del 100 %.**
+> Este manual sin conexión (en sus cuatro ediciones lingüísticas) ha sido diseñado, redactado, adaptado, auditado y ensamblado mediante **sistemas agénticos de inteligencia artificial**. Aunque el inventario gramatical, las comprobaciones cruzadas y las revisiones se han basado en **obras y recursos de referencia rigurosos** (incluido *Bee's Ultimate Grammar Dictionary*, contrastado con 17 obras reconocidas como *DoJG*, *日本語文型辞典*, *NINJAL*, *IMABI* o *どんなときどう使う*), **no podemos garantizar una corrección del 100 %** en cada ejemplo, matiz gramatical o traducción. Recomendamos usarlo como consulta estructurada junto con contenido nativo y manuales de referencia, y abrir un [Issue en GitHub](https://github.com/Climaxtologist/complete-japanese-grammar-manual/issues) si detectas algún error.
+
 ---
 
 <a id="portugues"></a>
@@ -182,6 +201,12 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 - **Busca instantânea (`/` ou `⌘K` / `Ctrl+K`):** pesquise por kanji, kana, romaji, português, termo gramatical ou **1.580 redirecionamentos inteligentes**.
 - **Áudio integrado (`6.070` MP3):** velocidade **`1×` / `0,75×`** e reprodução sequencial **`Ouvir A → B`** nos pares contrastivos.
 - **Progresso local e temas de leitura:** tema **Papel / Noite** (`☾` / `☀`), botão **Marcar como aprendido** (`✓`) salvo em `localStorage` e navegação sequencial com **`←`** e **`→`**.
+
+### Metodologia, criação com sistemas agênticos e aviso de precisão
+
+> [!IMPORTANT]
+> **Projeto criado com sistemas agênticos — não garantimos 100% de precisão.**
+> Este manual offline (em todas as quatro edições de idioma) foi projetado, redigido, adaptado, auditado e montado com o uso de **sistemas agênticos de inteligência artificial**. Embora o inventário gramatical, as verificações cruzadas e as revisões tenham sido fundamentados em **obras e recursos de referência rigorosos** (incluindo *Bee's Ultimate Grammar Dictionary*, cruzado com 17 referências consolidadas como *DoJG*, *日本語文型辞典*, *NINJAL*, *IMABI* e *どんなときどう使う*), **não podemos garantir 100% de exatidão** em todos os exemplos, nuances gramaticais ou traduções. Recomendamos utilizá-lo como referência estruturada de estudo em conjunto com material nativo e gramáticas de referência, e abrir uma [Issue no GitHub](https://github.com/Climaxtologist/complete-japanese-grammar-manual/issues) caso encontre algum erro.
 
 ---
 
